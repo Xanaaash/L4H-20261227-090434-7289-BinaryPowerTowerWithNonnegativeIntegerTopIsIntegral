@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-090434-7289-BinaryPowerTowerWithNonnegativeIntegerTopIsIntegral",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a0c109ec7d038f10ce44552a0fad10f6344a648c80f6db8a20a2ce37ba9546ac",
+      "source": {
+        "revision": "fd58a088b911d96ddd9edeae3593ba5c4533d737",
+        "path": "README.md",
+        "sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733",
+        "authors": [
+          "Լ.Ƭ."
+        ],
+        "locator": "MathOverflow question 140261, second revision, first paragraph, sentence following the displayed definition",
+        "prior_credit": "Լ.Ƭ. states this observation in the first paragraph of the second revision on MathOverflow."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$ and every nonnegative integer $a$, the number $f_n(a)$ is an integer.",
+          "title": "Integer values of towers of twos with nonnegative integer tops",
+          "value": "The nonnegative case identifies the familiar range in which integer values persist at every positive height."
+        },
+        "zh": {
+          "statement": "对任意正整数 $n$ 和非负整数 $a$，$f_n(a)$ 都是整数。",
+          "title": "底数为二且顶端为非负整数的指数塔的整数性",
+          "value": "这个背景结论指出，顶端为非负整数时，每个正层数都得到整数。"
+        }
+      }
+    }
+  }
 }
