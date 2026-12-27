@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a0c109ec7d038f10ce44552a0fad10f6344a648c80f6db8a20a2ce37ba9546ac",
-      "source": {
-        "revision": "fd58a088b911d96ddd9edeae3593ba5c4533d737",
-        "path": "README.md",
-        "sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733",
-        "authors": [
-          "Լ.Ƭ."
-        ],
-        "locator": "MathOverflow question 140261, second revision, first paragraph, sentence following the displayed definition",
-        "prior_credit": "Լ.Ƭ. states this observation in the first paragraph of the second revision on MathOverflow."
-      },
       "reading": {
         "en": {
           "statement": "For every positive integer $n$ and every nonnegative integer $a$, the number $f_n(a)$ is an integer.",
@@ -35,7 +23,43 @@
           "title": "底数为二且顶端为非负整数的指数塔的整数性",
           "value": "这个背景结论指出，顶端为非负整数时，每个正层数都得到整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The top exponent may be zero. The first allowed height is one.",
+        "correspondence": {
+          "conclusion": "The nonnegative case identifies the familiar range in which integer values persist at every positive height.",
+          "correspondence": "Iterating the real exponential map with base two places the next copy of two below the current value. An integer witness is cast to the reals for the final equality. Both the height and the starting integer are universally quantified.",
+          "definitions": "Set $f_0(a)=a$ and $f_{j+1}(a)=2^{f_j(a)}$ using real exponentiation. The height $n$ counts the copies of two, and $a$ is the top exponent.",
+          "hypotheses": "All positive heights and all nonnegative integer starting exponents.",
+          "reviewer": "site-review-DlK4qaRUxkU8AehhW5aLILj9oylXILCCuEDBJJqxLl0",
+          "scope": "The top exponent may be zero. The first allowed height is one.",
+          "source_statement": "For every positive integer $n$ and every nonnegative integer $a$, the number $f_n(a)$ is an integer."
+        },
+        "dependencies": "Real powers with base two, iteration of a function, integer casts and natural heights.",
+        "domains": "All positive heights and all nonnegative integer starting exponents.",
+        "evidence": {
+          "audit_sha256": "3d8baa181f73a5687c9b11c056d6c01f5cd4a65067b75e8ddbb717dade4cb579",
+          "owner_pull_request": 1,
+          "proposal_sha256": "758da87a8d2e7e0e396eb9bb3fd88d78b23b0daadd4a5994e2929399e5d4d327"
+        },
+        "nonvacuity": "Height one and top exponent zero meet the parameter constraints.",
+        "preparer": "site-publication-fd58a088b911d96ddd9edeae3593ba5c4533d737",
+        "reviewer": "site-review-DlK4qaRUxkU8AehhW5aLILj9oylXILCCuEDBJJqxLl0",
+        "source_sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733",
+        "target_digest": "a0c109ec7d038f10ce44552a0fad10f6344a648c80f6db8a20a2ce37ba9546ac"
+      },
+      "source": {
+        "authors": [
+          "Լ.Ƭ."
+        ],
+        "locator": "MathOverflow question 140261, second revision, first paragraph, sentence following the displayed definition",
+        "path": "README.md",
+        "prior_credit": "Լ.Ƭ. states this observation in the first paragraph of the second revision on MathOverflow.",
+        "revision": "fd58a088b911d96ddd9edeae3593ba5c4533d737",
+        "sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733"
+      },
+      "state": "ready",
+      "target_digest": "a0c109ec7d038f10ce44552a0fad10f6344a648c80f6db8a20a2ce37ba9546ac"
     }
   }
 }
