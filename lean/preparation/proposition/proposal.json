@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "positive integer $n$",
+      "id": "height",
+      "lean_fragment": "0 < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "non-negative integer $a$",
+      "id": "top",
+      "lean_fragment": "0 ≤ a",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$f_n(a)$ is an integer",
+      "id": "integer",
+      "lean_fragment": "∃ m : ℤ, binaryTower140261 n a = (m : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-fd58a088b911d96ddd9edeae3593ba5c4533d737",
+  "reading": {
+    "en": {
+      "contribution": "The nonnegative case identifies the familiar range in which integer values persist at every positive height.",
+      "credit": "Լ.Ƭ. states this observation in the first paragraph of the second revision on MathOverflow.",
+      "motivation": "The starting exponent controls whether the first step already has an integral value.",
+      "statement": "For every positive integer $n$ and every nonnegative integer $a$, the number $f_n(a)$ is an integer.",
+      "title": "Integer values of towers of twos with nonnegative integer tops"
+    },
+    "zh": {
+      "contribution": "这个背景结论指出，顶端为非负整数时，每个正层数都得到整数。",
+      "credit": "Լ.Ƭ. 在 MathOverflow 第二版的首段陈述了这一事实。",
+      "motivation": "顶端指数的取值决定第一步是否得到整数。",
+      "statement": "对任意正整数 $n$ 和非负整数 $a$，$f_n(a)$ 都是整数。",
+      "title": "底数为二且顶端为非负整数的指数塔的整数性"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-090434-7289-BinaryPowerTowerWithNonnegativeIntegerTopIsIntegral",
+  "review_scope": {
+    "boundary_cases": "The top exponent may be zero. The first allowed height is one.",
+    "correspondence": {
+      "conclusion": "The nonnegative case identifies the familiar range in which integer values persist at every positive height.",
+      "correspondence": "Iterating the real exponential map with base two places the next copy of two below the current value. An integer witness is cast to the reals for the final equality. Both the height and the starting integer are universally quantified.",
+      "definitions": "Set $f_0(a)=a$ and $f_{j+1}(a)=2^{f_j(a)}$ using real exponentiation. The height $n$ counts the copies of two, and $a$ is the top exponent.",
+      "hypotheses": "All positive heights and all nonnegative integer starting exponents.",
+      "reviewer": "site-review-DlK4qaRUxkU8AehhW5aLILj9oylXILCCuEDBJJqxLl0",
+      "scope": "The top exponent may be zero. The first allowed height is one.",
+      "source_statement": "For every positive integer $n$ and every nonnegative integer $a$, the number $f_n(a)$ is an integer."
+    },
+    "dependencies": "Real powers with base two, iteration of a function, integer casts and natural heights.",
+    "domains": "All positive heights and all nonnegative integer starting exponents.",
+    "nonvacuity": "Height one and top exponent zero meet the parameter constraints.",
+    "preparer": "site-publication-fd58a088b911d96ddd9edeae3593ba5c4533d737",
+    "reviewer": "site-review-DlK4qaRUxkU8AehhW5aLILj9oylXILCCuEDBJJqxLl0",
+    "source_sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733",
+    "target_digest": "a0c109ec7d038f10ce44552a0fad10f6344a648c80f6db8a20a2ce37ba9546ac"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Լ.Ƭ."
+    ],
+    "locator": "MathOverflow question 140261, second revision, first paragraph, sentence following the displayed definition",
+    "path": "README.md",
+    "prior_credit": "Լ.Ƭ. states this observation in the first paragraph of the second revision on MathOverflow.",
+    "revision": "fd58a088b911d96ddd9edeae3593ba5c4533d737",
+    "sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733"
+  },
+  "source_digest": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733",
+  "sources": {
+    "README.md": {
+      "sha256": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Pow.Real\n\nnoncomputable def binaryTower140261 (n : ℕ) (a : ℤ) : ℝ :=\n  (fun x : ℝ => (2 : ℝ) ^ x)^[n] (a : ℝ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (a : ℤ), 0 < n → 0 ≤ a →\n    ∃ m : ℤ, binaryTower140261 n a = (m : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "a0c109ec7d038f10ce44552a0fad10f6344a648c80f6db8a20a2ce37ba9546ac"
+  },
+  "target_id": "proposition"
+}

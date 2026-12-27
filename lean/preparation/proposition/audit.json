@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Height one adds precisely the first real power of two to the chosen top.",
+      "clause": "height",
+      "conclusion": "The result applies separately at every permitted height with an integer witness.",
+      "definitions": "The iterate count counts powers of two and leaves the integer top as the zero iterate.",
+      "dependencies": "The natural-number count and real function iteration encode the source recursion.",
+      "hypotheses": "The strict height bound excludes the zero layer exactly as the source requires.",
+      "nonvacuity": "At height one and top zero the tower is one, supplying an admissible case.",
+      "quantifiers": "The assertion ranges over every positive integer height independently of the top.",
+      "scope_and_credit": "The height bound comes directly from the author's positive-height observation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At top zero and height two the successive outputs are one and two.",
+      "clause": "top",
+      "conclusion": "For each admitted top the result asks for an integer witness at every positive height.",
+      "definitions": "The top is an integer cast into the real input of the iterated exponential.",
+      "dependencies": "Each power of two with a nonnegative integer exponent remains a nonnegative integer.",
+      "hypotheses": "The nonnegative bound permits zero and excludes the separate negative question.",
+      "nonvacuity": "All nonnegative integer tops are eligible, including top one at height one.",
+      "quantifiers": "Every integer top at or above zero is quantified independently of height.",
+      "scope_and_credit": "The first paragraph gives this exact domain for the observation credited to its author.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For height one and top two, real exponentiation gives the integer four.",
+      "clause": "integer",
+      "conclusion": "The conclusion asserts exact integrality and leaves the value free to vary.",
+      "definitions": "Real equality to an integer cast expresses membership in the integers.",
+      "dependencies": "Equality to a cast avoids rounding or truncating any intermediate value.",
+      "hypotheses": "The same tower retains its real exponentiation throughout the recursion.",
+      "nonvacuity": "The sample height one and top two supplies the witness four without an extra premise.",
+      "quantifiers": "The integer witness is existential and may depend on the height and top.",
+      "scope_and_credit": "This is the complete conclusion of the observation in the second revision.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "758da87a8d2e7e0e396eb9bb3fd88d78b23b0daadd4a5994e2929399e5d4d327",
+  "repository": "lean4human/L4H-20261227-090434-7289-BinaryPowerTowerWithNonnegativeIntegerTopIsIntegral",
+  "reviewer_operation": "site-review-DlK4qaRUxkU8AehhW5aLILj9oylXILCCuEDBJJqxLl0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first paragraph supplies the tower and the entire universal assertion. The Lean statement keeps both universal variables, the two respective bounds, the real exponentiation and equality to an integer cast. The observation is independent of a solution to the question in paragraph two.",
+  "source_digest": "bcfd10f2857bb8e20511960d871c715ff0005bde7a6e0ffe26d23c6ecdb2b733",
+  "target_id": "proposition"
+}
